@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Purchased</title>
+</head>
+<body>
+
+<h1>Купленные цветы</h1>
+
+{% for flower in flowers %}
+
+<div>
+    <p>{{ flower.title }}</p>
+    <p>{{ flower.price }}</p>
+</div>
+
+<hr>
+
+{% endfor %}
+
+</body>
+</html>

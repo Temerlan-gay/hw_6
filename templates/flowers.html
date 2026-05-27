@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Flowers</title>
+</head>
+<body>
+
+<h1>Цветы</h1>
+
+<form action="/flowers" method="post">
+
+    <input
+        type="text"
+        name="title"
+        placeholder="Название"
+    >
+
+    <input
+        type="number"
+        name="count"
+        placeholder="Количество"
+    >
+
+    <input
+        type="number"
+        name="price"
+        placeholder="Цена"
+    >
+
+    <button type="submit">
+        Добавить
+    </button>
+
+</form>
+
+<hr>
+
+{% for flower in flowers %}
+
+<div>
+    <p>{{ flower.title }}</p>
+    <p>{{ flower.price }}</p>
+
+    <form action="/cart/items" method="post">
+
+        <input
+            type="hidden"
+            name="flower_id"
+            value="{{ flower.id }}"
+        >
+
+        <button type="submit">
+            В корзину
+        </button>
+
+    </form>
+</div>
+
+<hr>
+
+{% endfor %}
+
+</body>
+</html>

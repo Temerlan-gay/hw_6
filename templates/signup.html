@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup</title>
+</head>
+<body>
+
+<h1>Регистрация</h1>
+
+<form action="/signup" method="post" enctype="multipart/form-data">
+
+    <input
+        type="email"
+        name="email"
+        placeholder="Email"
+    >
+
+    <input
+        type="text"
+        name="full_name"
+        placeholder="Имя Фамилия"
+    >
+
+    <input
+        type="password"
+        name="password"
+        placeholder="Пароль"
+    >
+
+    <input
+        type="file"
+        name="photo"
+    >
+
+    <button type="submit">
+        Зарегистрироваться
+    </button>
+
+</form>
+
+</body>
+</html>
